@@ -13,7 +13,7 @@ These are guided personal labs and simulated tickets, not production work.
 | Project | What it shows | Status |
 | --- | --- | --- |
 | [Active Directory homelab](https://github.com/EN-Ignoto/active-directory-homelab) | Windows Server 2025 domain controller with DNS, a time source and documented checks | Completed: first stage |
-| Help desk cases | Windows sign-in problem and shared folder access, each tested from the affected user's account | In Progress: two cases completed |
+| [Help desk cases](https://github.com/EN-Ignoto/help-desk-cases) | Windows sign-in problem and shared folder access, each tested from the affected user's account | Completed: two cases, more planned |
 
 ## Planned next
 
