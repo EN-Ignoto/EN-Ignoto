@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ali
 
-<!--
-**EN-Ignoto/EN-Ignoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at the University of Central Florida, with a minor in Secure Computing and Networks. I'm looking for a paid IT internship, help desk, desktop support or IT support role in the Orlando and Kissimmee area.
 
-Here are some ideas to get you started:
+**Certifications:** CompTIA Network+ · CompTIA Security+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also work in retail, mainly as a cashier, where many of my customers are tourists. I start with open questions, find out what the person needs, and check what they have already tried before I look for a solution. I bring the same approach to supporting users.
+
+## Projects
+
+These are guided personal labs and simulated tickets, not production work.
+
+| Project | What it shows | Status |
+| --- | --- | --- |
+| [Active Directory homelab](https://github.com/EN-Ignoto/active-directory-homelab) | Windows Server 2025 domain controller with DNS, a time source and documented checks | Completed: first stage |
+| Help desk cases | Windows sign-in problem and shared folder access, each tested from the affected user's account | In Progress: two cases completed |
+
+## Planned next
+
+Not started yet, in this order:
+
+1. Employee lifecycle: accounts, groups, shared folder access and offboarding
+2. Windows 11 workstation and domain join
+3. Computer inventory with PowerShell
+
+## Tools I have used in these labs
+
+Windows Server 2025 · Windows 11 Pro · Active Directory · DNS · PowerShell · Fedora Linux · KVM/libvirt
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/eddabdoubyali)
